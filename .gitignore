@@ -6,5 +6,13 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
+# Virtual environments & environment variables
 .venv
+.env
+
+# Local databases
+*.db
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
